@@ -1,0 +1,254 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\code\\udemy\\OH-49\\RoyalVilla\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|c:\\code\\udemy\\oh-49\\royalvilla\\royalvilla_api\\models\\dto\\villacreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|solutionrelative:royalvilla_api\\models\\dto\\villacreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|c:\\code\\udemy\\oh-49\\royalvilla\\royalvilla_api\\controllers\\villacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|solutionrelative:royalvilla_api\\controllers\\villacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|c:\\code\\udemy\\oh-49\\royalvilla\\royalvilla_api\\models\\villa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|solutionrelative:royalvilla_api\\models\\villa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|c:\\code\\udemy\\oh-49\\royalvilla\\royalvilla_api\\royalvilla_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|solutionrelative:royalvilla_api\\royalvilla_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Migrations\\20260724131816_MakeImageUrlOptional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RoyalVilla_API\\Migrations\\20260724131816_MakeImageUrlOptional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|c:\\code\\udemy\\oh-49\\royalvilla\\royalvilla_api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|solutionrelative:royalvilla_api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|c:\\code\\udemy\\oh-49\\royalvilla\\royalvilla_api\\migrations\\20260724124237_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|solutionrelative:royalvilla_api\\migrations\\20260724124237_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|c:\\code\\udemy\\oh-49\\royalvilla\\royalvilla_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|solutionrelative:royalvilla_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Migrations\\20260724035700_New.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RoyalVilla_API\\Migrations\\20260724035700_New.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|c:\\code\\udemy\\oh-49\\royalvilla\\royalvilla_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|solutionrelative:royalvilla_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|c:\\code\\udemy\\oh-49\\royalvilla\\royalvilla_api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|solutionrelative:royalvilla_api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|c:\\code\\udemy\\oh-49\\royalvilla\\royalvilla_api\\royalvilla_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|solutionrelative:royalvilla_api\\royalvilla_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|c:\\code\\udemy\\oh-49\\royalvilla\\royalvilla_api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|solutionrelative:royalvilla_api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|c:\\code\\udemy\\oh-49\\royalvilla\\royalvilla_api\\royalvilla_api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{7F8FE35F-097D-A427-CC28-7C8D760F54F6}|RoyalVilla_API\\RoyalVilla_API.csproj|solutionrelative:royalvilla_api\\royalvilla_api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VillaCreateDTO.cs",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Models\\DTO\\VillaCreateDTO.cs",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\Models\\DTO\\VillaCreateDTO.cs",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Models\\DTO\\VillaCreateDTO.cs",
+              "RelativeToolTip": "RoyalVilla_API\\Models\\DTO\\VillaCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T13:28:29.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260724131816_MakeImageUrlOptional.cs",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Migrations\\20260724131816_MakeImageUrlOptional.cs",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\Migrations\\20260724131816_MakeImageUrlOptional.cs",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Migrations\\20260724131816_MakeImageUrlOptional.cs",
+              "RelativeToolTip": "RoyalVilla_API\\Migrations\\20260724131816_MakeImageUrlOptional.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T13:18:16.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260724124237_Initial.cs",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Migrations\\20260724124237_Initial.cs",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\Migrations\\20260724124237_Initial.cs",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Migrations\\20260724124237_Initial.cs",
+              "RelativeToolTip": "RoyalVilla_API\\Migrations\\20260724124237_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T12:42:37.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Villa.cs",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Models\\Villa.cs",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\Models\\Villa.cs",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Models\\Villa.cs",
+              "RelativeToolTip": "RoyalVilla_API\\Models\\Villa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T14:01:08.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RoyalVilla_API.http",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\RoyalVilla_API.http",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\RoyalVilla_API.http",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\RoyalVilla_API.http",
+              "RelativeToolTip": "RoyalVilla_API\\RoyalVilla_API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-07-23T12:38:42.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "RoyalVilla_API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T12:26:46.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VillaController.cs",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Controllers\\VillaController.cs",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\Controllers\\VillaController.cs",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Controllers\\VillaController.cs",
+              "RelativeToolTip": "RoyalVilla_API\\Controllers\\VillaController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAAEUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T22:06:33.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260724035700_New.cs",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Migrations\\20260724035700_New.cs",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\Migrations\\20260724035700_New.cs",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Migrations\\20260724035700_New.cs",
+              "RelativeToolTip": "RoyalVilla_API\\Migrations\\20260724035700_New.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T03:57:00.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Program.cs",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\Program.cs",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Program.cs",
+              "RelativeToolTip": "RoyalVilla_API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T13:52:54.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\appsettings.json",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\appsettings.json",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\appsettings.json",
+              "RelativeToolTip": "RoyalVilla_API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-23T04:47:08.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\appsettings.Development.json",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\appsettings.Development.json",
+              "RelativeToolTip": "RoyalVilla_API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-23T12:38:49.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RoyalVilla_API.csproj",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\RoyalVilla_API.csproj",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\RoyalVilla_API.csproj",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\RoyalVilla_API.csproj",
+              "RelativeToolTip": "RoyalVilla_API\\RoyalVilla_API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-23T12:40:47.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "RoyalVilla_API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-23T12:38:35.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RoyalVilla_API",
+              "DocumentMoniker": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\RoyalVilla_API.csproj",
+              "RelativeDocumentMoniker": "RoyalVilla_API\\RoyalVilla_API.csproj",
+              "ToolTip": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\RoyalVilla_API.csproj",
+              "RelativeToolTip": "RoyalVilla_API\\RoyalVilla_API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-21T12:28:19.096Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
