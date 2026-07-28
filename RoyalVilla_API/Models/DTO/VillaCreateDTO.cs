@@ -4,8 +4,6 @@ namespace RoyalVilla_API.Models.DTO
 {
     public class VillaCreateDTO
     {
-        [Key]
-        public int Id { get; set; }
 
         [MaxLength(50)]
         [Required]

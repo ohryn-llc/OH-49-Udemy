@@ -158,3 +158,5 @@ C:\code\udemy\OH-49\RoyalVilla\RoyalVilla_API\obj\Debug\net10.0\RoyalVilla_API.p
 C:\code\udemy\OH-49\RoyalVilla\RoyalVilla_API\obj\Debug\net10.0\RoyalVilla_API.genruntimeconfig.cache
 C:\code\udemy\OH-49\RoyalVilla\RoyalVilla_API\obj\Debug\net10.0\ref\RoyalVilla_API.dll
 C:\code\udemy\OH-49\RoyalVilla\RoyalVilla_API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla_API\obj\Debug\net10.0\RoyalVilla_API.sourcelink.json
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla_API\bin\Debug\net10.0\AutoMapper.dll

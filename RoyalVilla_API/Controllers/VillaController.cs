@@ -3,7 +3,9 @@ using Microsoft.AspNetCore.Mvc;
 using RoyalVilla_API.Data;
 using System.Reflection.Metadata.Ecma335;
 using RoyalVilla_API.Models;
+using RoyalVilla_API.Models.DTO;
 using Microsoft.EntityFrameworkCore;
+using AutoMapper;
 
 namespace RoyalVilla_API.Controllers
 {
@@ -14,16 +16,20 @@ namespace RoyalVilla_API.Controllers
     {
 
         private readonly ApplicationDbContext _db;
-        public VillaController(ApplicationDbContext db)
+        private readonly IMapper _mapper;
+        public VillaController(ApplicationDbContext db, IMapper mapper)
         {
 
             _db = db;
+            _mapper = mapper;
         }
         [HttpGet]
-        public async Task<ActionResult<IEnumerable<Villa>>> GetVillas()
+        public async Task<ActionResult<IEnumerable<VillaDTO>>> GetVillas()
         {
 
-            return Ok(await _db.Villa.ToListAsync());
+            var villas = await _db.Villa.ToListAsync();
+            return Ok(_mapper.Map<List<VillaDTO>>(villas));
+            //return Ok(await _db.Villa.ToListAsync());
         }
         //[HttpGet]
         ////[Route("/GetVillas")]
@@ -35,14 +41,21 @@ namespace RoyalVilla_API.Controllers
         //}
 
         [HttpGet("{id:int}")]
-        public async Task<ActionResult<Villa>> GetVillasById(int id)
+        public async Task<ActionResult<ApiResponse<VillaDTO>>> GetVillasById(int id)
         {
             try
             {
                 if (id <= 0)
                 {
-                    return BadRequest("Villa ID must be greater than 0");
+                    //return BadRequest("Villa ID must be greater than 0");
+                    return new ApiResponse<VillaDTO>()
+                    {
 
+                        StatusCode = 400,
+                        Errors = new { message = "Villa ID must be greater than 0" },
+                        Success = false,
+                        Message = "Bad Request"
+                    };
                 }
 
                 var villa  = await _db.Villa.FirstOrDefaultAsync(u => u.Id == id);
@@ -51,7 +64,15 @@ namespace RoyalVilla_API.Controllers
                     return NotFound($"Villa with ID {id} was not found");
                 }
 
-                return Ok(villa);
+                return new ApiResponse<VillaDTO>()
+                {
+
+                    StatusCode = 200,
+                    Success = true,
+                    Message = "Retrieved successfully",
+                    Data = _mapper.Map<VillaDTO>(villa)
+                };
+                //return Ok(_mapper.Map<VillaDTO>(villa));
             }
             catch (Exception ex)
             {
@@ -60,24 +81,121 @@ namespace RoyalVilla_API.Controllers
         }
 
         [HttpPost]
-        public async Task<ActionResult<Villa>> CreateVilla(Villa villa)
+        public async Task<ActionResult<VillaCreateDTO>> CreateVilla(VillaCreateDTO villaDTO)
         {
 
             try
             {
-                if (villa==null)
+                if (villaDTO == null)
                 {
                     return BadRequest("Villa data is required");
 
                 }
 
+                var duplicateVilla = await _db.Villa.FirstOrDefaultAsync(u => u.Name.ToLower() == villaDTO.Name.ToLower()); //check if villa with same name exists
+
+                if (duplicateVilla != null)
+                {
+
+                    return Conflict($"A villa with the name {villaDTO.Name} already exists.");
+                }
+
+                //Villa villa = new Villa() { 
+                //    Name = villaDTO.Name,
+                //    Details = villaDTO.Details,
+                //    Rate = villaDTO.Rate,
+                //    Sqft = villaDTO.Sqft,
+                //    Occupancy = villaDTO.Occupancy,
+                //    ImageUrl = villaDTO.ImageUrl,
+                //    CreatedDate = DateTime.Now
+                //    //do not need id to be populated, will auto add
+                //};
+                Villa villa = _mapper.Map<Villa>(villaDTO);
+            
+
                 await _db.Villa.AddAsync(villa);
                 await _db.SaveChangesAsync();
-                return Ok(villa);
+                return CreatedAtAction(nameof(CreateVilla), new { id = villa.Id }, _mapper.Map<VillaDTO>(villa));
+                //return CreatedAtAction(nameof(CreateVilla), new {id=villa.Id});//returns id of newly created villa while creating object
+                //return CreatedAtAction(nameof(CreateVilla), new { id = villa.Id }, villa);//returns id and complete object of new villa while creating object
+                //return Ok(villaDTO);
             }
             catch (Exception ex)
             {
                 return StatusCode(StatusCodes.Status500InternalServerError, $"An error occurred while creating the villa: {ex.Message}");
+            }
+        }
+
+        [HttpPut("{id:int}")]
+        public async Task<ActionResult<VillaUpdateDTO>> UpdateVilla(int id, VillaUpdateDTO villaDTO)
+        {
+
+            try
+            {
+                if (villaDTO == null)
+                {
+                    return BadRequest("Villa data is required");
+
+                }
+
+                if(id != villaDTO.Id)
+                {
+                    return BadRequest("Villa ID mismatch");
+                }
+
+                var existingVilla = await _db.Villa.FirstOrDefaultAsync(u => u.Id == id); //check if villa exists
+
+                if(existingVilla == null)
+                {
+                    return NotFound($"Villa with ID {id} was not found");
+                }
+
+                var duplicateVilla = await _db.Villa.FirstOrDefaultAsync(u => u.Name.ToLower() == villaDTO.Name.ToLower() && u.Id != id); //check if villa with same name exists
+
+                if(duplicateVilla != null)
+                {
+
+                    return Conflict($"A villa with the name {villaDTO.Name} already exists.");
+                }
+                Villa villa = _mapper.Map(villaDTO,existingVilla);
+
+                existingVilla.UpdatedDate = DateTime.Now;
+
+                await _db.SaveChangesAsync();
+
+                
+                return Ok(villaDTO);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(StatusCodes.Status500InternalServerError, $"An error occurred while updating the villa: {ex.Message}");
+            }
+        }
+
+        [HttpDelete("{id:int}")]
+        public async Task<ActionResult<Villa>> DeleteVilla(int id)
+        {
+
+            try
+            {
+
+                var existingVilla = await _db.Villa.FirstOrDefaultAsync(u => u.Id == id); //check if villa exists
+
+                if (existingVilla == null)
+                {
+                    return NotFound($"Villa with ID {id} was not found");
+                }
+
+                _db.Villa.Remove(existingVilla);
+
+                await _db.SaveChangesAsync();
+
+
+                return NoContent();
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(StatusCodes.Status500InternalServerError, $"An error occurred while deleting the villa: {ex.Message}");
             }
         }
 
