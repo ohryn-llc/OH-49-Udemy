@@ -9,7 +9,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[RoyalVilla_API.Models.DTO.VillaDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[RoyalVilla_API.Models.DTO.VillaDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -35,7 +35,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.VillaCreateDTO",
+        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.VillaDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -92,7 +92,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.VillaUpdateDTO",
+        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.VillaDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -118,7 +118,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.Villa",
+        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.VillaDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",

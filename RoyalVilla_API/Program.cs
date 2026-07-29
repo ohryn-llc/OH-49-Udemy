@@ -20,6 +20,7 @@ builder.Services.AddAutoMapper(o =>
     o.CreateMap<Villa, VillaCreateDTO>().ReverseMap(); //will map from Villa to VillaCreateDTO. ReverseMap() will map from VillaCreateDTO to Villa and vice versa
     o.CreateMap<Villa, VillaUpdateDTO>().ReverseMap();
     o.CreateMap<Villa, VillaDTO>().ReverseMap();
+    o.CreateMap<VillaUpdateDTO, VillaDTO>().ReverseMap();
 });
 
 var app = builder.Build();
