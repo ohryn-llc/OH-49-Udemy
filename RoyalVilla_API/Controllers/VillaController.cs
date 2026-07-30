@@ -13,6 +13,7 @@ namespace RoyalVilla_API.Controllers
     //[Route("api/[controller]")]
     [Route("api/villa")]
     [ApiController]
+    //[Authorize(Roles = "Customer,Admin")]
     public class VillaController : ControllerBase
     {
 
@@ -25,7 +26,7 @@ namespace RoyalVilla_API.Controllers
             _mapper = mapper;
         }
         [HttpGet]
-        [Authorize]
+        //[Authorize(Roles ="Admin")]//wiill override the class level authorization at controller level
         [ProducesResponseType(typeof(ApiResponse<VillaDTO>), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status500InternalServerError)]
         //adding these tags will display in scalar what are the possible responses for API endpoint
@@ -49,6 +50,8 @@ namespace RoyalVilla_API.Controllers
         //}
 
         [HttpGet("{id:int}")]
+        //[Authorize(Roles = "Customer,Admin")]
+        //[AllowAnonymous]
         [ProducesResponseType(typeof(ApiResponse<VillaDTO>), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status404NotFound)]
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status500InternalServerError)]
