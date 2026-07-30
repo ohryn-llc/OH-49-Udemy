@@ -6,6 +6,7 @@ using RoyalVilla_API.Models;
 using RoyalVilla_API.Models.DTO;
 using Microsoft.EntityFrameworkCore;
 using AutoMapper;
+using Microsoft.AspNetCore.Authorization;
 
 namespace RoyalVilla_API.Controllers
 {
@@ -24,6 +25,7 @@ namespace RoyalVilla_API.Controllers
             _mapper = mapper;
         }
         [HttpGet]
+        [Authorize]
         [ProducesResponseType(typeof(ApiResponse<VillaDTO>), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status500InternalServerError)]
         //adding these tags will display in scalar what are the possible responses for API endpoint

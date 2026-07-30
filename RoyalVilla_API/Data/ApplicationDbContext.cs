@@ -9,6 +9,8 @@ namespace RoyalVilla_API.Data
         
         }
 
+        public DbSet<User> users { get; set; }
+
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
