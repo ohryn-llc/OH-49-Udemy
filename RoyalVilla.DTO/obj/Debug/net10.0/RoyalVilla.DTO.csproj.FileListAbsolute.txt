@@ -1,0 +1,13 @@
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla.DTO\obj\Debug\net10.0\RoyalVilla.DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla.DTO\obj\Debug\net10.0\RoyalVilla.DTO.AssemblyInfoInputs.cache
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla.DTO\obj\Debug\net10.0\RoyalVilla.DTO.AssemblyInfo.cs
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla.DTO\obj\Debug\net10.0\RoyalVilla.DTO.csproj.CoreCompileInputs.cache
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla.DTO\obj\Debug\net10.0\RoyalVilla.DTO.sourcelink.json
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla.DTO\bin\Debug\net10.0\RoyalVilla.DTO.deps.json
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla.DTO\bin\Debug\net10.0\RoyalVilla.DTO.dll
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla.DTO\bin\Debug\net10.0\RoyalVilla.DTO.pdb
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla.DTO\obj\Debug\net10.0\RoyalVilla.DTO.dll
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla.DTO\obj\Debug\net10.0\refint\RoyalVilla.DTO.dll
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla.DTO\obj\Debug\net10.0\RoyalVilla.DTO.pdb
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla.DTO\obj\Debug\net10.0\ref\RoyalVilla.DTO.dll
+C:\code\udemy\OH-49\RoyalVilla\RoyalVilla.DTO\obj\Debug\net10.0\RoyalVilla.DTO.csproj.AssemblyReference.cache
