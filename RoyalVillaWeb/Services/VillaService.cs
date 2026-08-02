@@ -16,60 +16,55 @@ namespace RoyalVillaWeb.Services
             //_clientfactory = httpClient;
             //_villaUrl = configuration.GetValue<string>("ServiceUrls:VillaAPI");
         }
-        public Task<T?> GetAllAsync<T>(string token)
+        public Task<T?> GetAllAsync<T>()
         {
             return SendAsync<T>(new ApiRequest
             {
 
                 ApiType = SD.ApiType.GET,
-                Url = apiEndpoint,
-                Token = token
+                Url = apiEndpoint
             });
         }
 
-        public Task<T?> GetAsync<T>(int id, string token)
+        public Task<T?> GetAsync<T>(int id)
         {
             return SendAsync<T>(new ApiRequest
             {
 
                 ApiType = SD.ApiType.GET,
-                Url = $"{apiEndpoint}/{id}",
-                Token = token
+                Url = $"{apiEndpoint}/{id}"
             });
         }
 
-        public Task<T?> CreateAsync<T>(VillaCreateDTO villaDto, string token)
+        public Task<T?> CreateAsync<T>(VillaCreateDTO villaDto)
         {
             return SendAsync<T>(new ApiRequest
             {
 
                 ApiType = SD.ApiType.POST,
                 Data = villaDto,
-                Url = apiEndpoint,
-                Token = token
+                Url = apiEndpoint
             });
         }
 
-        public Task<T?> UpdateAsync<T>(VillaUpdateDTO villaDto, string token)
+        public Task<T?> UpdateAsync<T>(VillaUpdateDTO villaDto)
         {
             return SendAsync<T>(new ApiRequest
             {
 
                 ApiType = SD.ApiType.PUT,
                 Data = villaDto,
-                Url = $"{apiEndpoint}/{villaDto.Id}",
-                Token = token
+                Url = $"{apiEndpoint}/{villaDto.Id}"
             });
         }
 
-        public Task<T?> DeleteAsync<T>(int id, string token)
+        public Task<T?> DeleteAsync<T>(int id)
         {
             return SendAsync<T>(new ApiRequest
             {
 
                 ApiType = SD.ApiType.DELETE,
-                Url = $"{apiEndpoint}/{id}",
-                Token = token
+                Url = $"{apiEndpoint}/{id}"
             });
         }
     }

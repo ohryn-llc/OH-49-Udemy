@@ -29,7 +29,7 @@ namespace RoyalVillaWeb.Controllers
             try
             {
 
-                var response = await _villaService.GetAllAsync<ApiResponse<List<VillaDTO>>>("");//we pass token here. Villa service is dynamic and flexible
+                var response = await _villaService.GetAllAsync<ApiResponse<List<VillaDTO>>>();//we pass token here. Villa service is dynamic and flexible
                 if (response != null && response.Success && response.Data != null)
                 {
 
@@ -63,7 +63,7 @@ namespace RoyalVillaWeb.Controllers
             try
             {
 
-                var response = await _villaService.CreateAsync<ApiResponse<VillaDTO>>(createDTO, "");//we pass token here. Villa service is dynamic and flexible
+                var response = await _villaService.CreateAsync<ApiResponse<VillaDTO>>(createDTO);//we pass token here. Villa service is dynamic and flexible
                 if (response != null && response.Success && response.Data != null)
                 {
 
@@ -92,7 +92,7 @@ namespace RoyalVillaWeb.Controllers
             try
             {
 
-                var response = await _villaService.GetAsync<ApiResponse<VillaDTO>>(id, "");//we pass token here. Villa service is dynamic and flexible
+                var response = await _villaService.GetAsync<ApiResponse<VillaDTO>>(id);//we pass token here. Villa service is dynamic and flexible
                 if (response != null && response.Success && response.Data != null)
                 {
 
@@ -114,7 +114,7 @@ namespace RoyalVillaWeb.Controllers
 
             try
             {
-                var response = await _villaService.DeleteAsync<ApiResponse<object>>(villaDTO.Id, "");//we pass token here. Villa service is dynamic and flexible
+                var response = await _villaService.DeleteAsync<ApiResponse<object>>(villaDTO.Id);//we pass token here. Villa service is dynamic and flexible
                 if (response != null && response.Success && response.Data != null)
                 {
 
@@ -142,7 +142,7 @@ namespace RoyalVillaWeb.Controllers
             try
             {
 
-                var response = await _villaService.GetAsync<ApiResponse<VillaDTO>>(id, "");//we pass token here. Villa service is dynamic and flexible
+                var response = await _villaService.GetAsync<ApiResponse<VillaDTO>>(id);//we pass token here. Villa service is dynamic and flexible
                 if (response != null && response.Success && response.Data != null)
                 {
 
@@ -164,7 +164,7 @@ namespace RoyalVillaWeb.Controllers
 
             try
             {
-                var response = await _villaService.UpdateAsync<ApiResponse<object>>(villaDTO, "");//we pass token here. Villa service is dynamic and flexible
+                var response = await _villaService.UpdateAsync<ApiResponse<object>>(villaDTO);//we pass token here. Villa service is dynamic and flexible
                 if (response != null && response.Success && response.Data != null)
                 {
 

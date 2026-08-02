@@ -27,7 +27,7 @@ namespace RoyalVillaWeb.Controllers
             try
             {
 
-                var response = await _villaService.GetAllAsync<ApiResponse<List<VillaDTO>>>("");//we pass token here. Villa service is dynamic and flexible
+                var response = await _villaService.GetAllAsync<ApiResponse<List<VillaDTO>>>();//we pass token here. Villa service is dynamic and flexible
                 if(response != null && response.Success && response.Data != null)
                 {
 
