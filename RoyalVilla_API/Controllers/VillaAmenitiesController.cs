@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using RoyalVilla_API.Data;
 using System.Reflection.Metadata.Ecma335;
 using RoyalVilla_API.Models;
-using RoyalVilla_API.Models.DTO;
+using RoyalVilla.DTO;
 using Microsoft.EntityFrameworkCore;
 using AutoMapper;
 using Microsoft.AspNetCore.Authorization;

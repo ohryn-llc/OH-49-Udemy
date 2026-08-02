@@ -1,6 +1,5 @@
 ﻿using System.Text;
 using RoyalVilla_API.Models;
-using RoyalVilla_API.Models.DTO;
 using AutoMapper;
 using RoyalVilla_API.Data;
 using Microsoft.AspNetCore.Components.Forms.Mapping;
@@ -8,6 +7,8 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using System.Security.Claims;
 using System.IdentityModel.Tokens.Jwt;
+using RoyalVilla.DTO;
+
 
 namespace RoyalVilla_API.Services
 {

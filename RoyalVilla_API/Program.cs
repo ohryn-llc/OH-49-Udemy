@@ -1,11 +1,11 @@
 using Microsoft.EntityFrameworkCore;
 using RoyalVilla_API.Data;
 using RoyalVilla_API.Models;
-using RoyalVilla_API.Models.DTO;
 using RoyalVilla_API.Services;
 using Scalar.AspNetCore;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using System.Text;
+using RoyalVilla.DTO;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi;
 
@@ -34,6 +34,8 @@ builder.Services.AddAuthentication(option =>
         ClockSkew = TimeSpan.Zero
     };
 });
+
+builder.Services.AddCors();
 
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
 {
@@ -94,6 +96,8 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
     app.MapScalarApiReference();
 }
+
+app.UseCors(o=>o.AllowAnyOrigin().AllowAnyHeader().AllowAnyMethod().WithExposedHeaders("*"));//does not restrict any user to use our API, allows users of any origin to access it.
 
 app.UseHttpsRedirection();
 app.UseAuthentication();

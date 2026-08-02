@@ -9,13 +9,13 @@
     "Parameters": [
       {
         "Name": "loginRequestDTO",
-        "Type": "RoyalVilla_API.Models.DTO.LoginRequestDTO",
+        "Type": "RoyalVilla.DTO.LoginRequestDTO",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.LoginResponseDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[RoyalVilla.DTO.LoginResponseDTO, RoyalVilla.DTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -24,7 +24,7 @@
         "StatusCode": 200
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -33,7 +33,7 @@
         "StatusCode": 500
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -53,13 +53,13 @@
     "Parameters": [
       {
         "Name": "registrationRequestDTO",
-        "Type": "RoyalVilla_API.Models.DTO.RegistrationRequestDTO",
+        "Type": "RoyalVilla.DTO.RegistrationRequestDTO",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.UserDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[RoyalVilla.DTO.UserDTO, RoyalVilla.DTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -68,7 +68,7 @@
         "StatusCode": 201
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -77,7 +77,7 @@
         "StatusCode": 500
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -86,7 +86,7 @@
         "StatusCode": 400
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -106,7 +106,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.VillaDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[RoyalVilla.DTO.VillaDTO, RoyalVilla.DTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -115,7 +115,7 @@
         "StatusCode": 200
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -135,13 +135,13 @@
     "Parameters": [
       {
         "Name": "villaDTO",
-        "Type": "RoyalVilla_API.Models.DTO.VillaCreateDTO",
+        "Type": "RoyalVilla.DTO.VillaCreateDTO",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.VillaDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[RoyalVilla.DTO.VillaDTO, RoyalVilla.DTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -150,7 +150,7 @@
         "StatusCode": 200
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -159,7 +159,7 @@
         "StatusCode": 404
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -168,7 +168,7 @@
         "StatusCode": 409
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -177,7 +177,7 @@
         "StatusCode": 500
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -197,7 +197,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.VillaAmenitiesDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[RoyalVilla.DTO.VillaAmenitiesDTO, RoyalVilla.DTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -206,7 +206,7 @@
         "StatusCode": 200
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -226,13 +226,13 @@
     "Parameters": [
       {
         "Name": "villaAmenitiesDTO",
-        "Type": "RoyalVilla_API.Models.DTO.VillaAmenitiesCreateDTO",
+        "Type": "RoyalVilla.DTO.VillaAmenitiesCreateDTO",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.VillaDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[RoyalVilla.DTO.VillaDTO, RoyalVilla.DTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -241,7 +241,7 @@
         "StatusCode": 200
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -250,7 +250,7 @@
         "StatusCode": 404
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -259,7 +259,7 @@
         "StatusCode": 409
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -268,7 +268,7 @@
         "StatusCode": 500
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -294,7 +294,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.VillaAmenitiesDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[RoyalVilla.DTO.VillaAmenitiesDTO, RoyalVilla.DTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -303,7 +303,7 @@
         "StatusCode": 200
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -312,7 +312,7 @@
         "StatusCode": 404
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -337,13 +337,13 @@
       },
       {
         "Name": "villaAmenitiesDTO",
-        "Type": "RoyalVilla_API.Models.DTO.VillaAmenitiesUpdateDTO",
+        "Type": "RoyalVilla.DTO.VillaAmenitiesUpdateDTO",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.VillaAmenitiesDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[RoyalVilla.DTO.VillaAmenitiesDTO, RoyalVilla.DTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -352,7 +352,7 @@
         "StatusCode": 200
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -361,7 +361,7 @@
         "StatusCode": 404
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -370,7 +370,7 @@
         "StatusCode": 409
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -379,7 +379,7 @@
         "StatusCode": 500
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -405,7 +405,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.VillaAmenitiesDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[RoyalVilla.DTO.VillaAmenitiesDTO, RoyalVilla.DTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -414,7 +414,7 @@
         "StatusCode": 204
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -423,7 +423,7 @@
         "StatusCode": 404
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -449,7 +449,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.VillaDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[RoyalVilla.DTO.VillaDTO, RoyalVilla.DTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -458,7 +458,7 @@
         "StatusCode": 200
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -467,7 +467,7 @@
         "StatusCode": 404
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -492,13 +492,13 @@
       },
       {
         "Name": "villaDTO",
-        "Type": "RoyalVilla_API.Models.DTO.VillaUpdateDTO",
+        "Type": "RoyalVilla.DTO.VillaUpdateDTO",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.VillaDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[RoyalVilla.DTO.VillaDTO, RoyalVilla.DTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -507,7 +507,7 @@
         "StatusCode": 200
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -516,7 +516,7 @@
         "StatusCode": 404
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -525,7 +525,7 @@
         "StatusCode": 409
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -534,7 +534,7 @@
         "StatusCode": 500
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -560,7 +560,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[RoyalVilla_API.Models.DTO.VillaDTO, RoyalVilla_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[RoyalVilla.DTO.VillaDTO, RoyalVilla.DTO, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -569,7 +569,7 @@
         "StatusCode": 200
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -578,7 +578,7 @@
         "StatusCode": 404
       },
       {
-        "Type": "RoyalVilla_API.Models.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "Type": "RoyalVilla.DTO.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",

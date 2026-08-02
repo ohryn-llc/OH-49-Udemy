@@ -2,8 +2,8 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Win32;
 using RoyalVilla_API.Models;
-using RoyalVilla_API.Models.DTO;
 using RoyalVilla_API.Services;
+using RoyalVilla.DTO;
 
 namespace RoyalVilla_API.Controllers
 {

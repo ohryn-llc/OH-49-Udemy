@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using RoyalVilla_API.Data;
 using System.Reflection.Metadata.Ecma335;
 using RoyalVilla_API.Models;
-using RoyalVilla_API.Models.DTO;
+using RoyalVilla.DTO;
 using Microsoft.EntityFrameworkCore;
 using AutoMapper;
 using Microsoft.AspNetCore.Authorization;
@@ -13,7 +13,8 @@ namespace RoyalVilla_API.Controllers
     //[Route("api/[controller]")]
     [Route("api/villa")]
     [ApiController]
-    //[Authorize(Roles = "Customer,Admin")]
+    //[Authorize]
+    //[Authorize(Roles = "Admin")]
     public class VillaController : ControllerBase
     {
 
@@ -52,6 +53,7 @@ namespace RoyalVilla_API.Controllers
         [HttpGet("{id:int}")]
         //[Authorize(Roles = "Customer,Admin")]
         //[AllowAnonymous]
+        [Authorize(Roles = "Admin")]
         [ProducesResponseType(typeof(ApiResponse<VillaDTO>), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status404NotFound)]
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status500InternalServerError)]
@@ -96,7 +98,7 @@ namespace RoyalVilla_API.Controllers
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status409Conflict)]
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status500InternalServerError)]
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status400BadRequest)]
-
+        [Authorize(Roles = "Admin")]
         public async Task<ActionResult<ApiResponse<VillaDTO>>> CreateVilla(VillaCreateDTO villaDTO)
         {
 
@@ -152,6 +154,7 @@ namespace RoyalVilla_API.Controllers
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status409Conflict)]
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status500InternalServerError)]
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status400BadRequest)]
+        [Authorize(Roles = "Admin")]
         public async Task<ActionResult<ApiResponse<VillaDTO>>> UpdateVilla(int id, VillaUpdateDTO villaDTO)
         {
 
@@ -202,6 +205,7 @@ namespace RoyalVilla_API.Controllers
         [ProducesResponseType(typeof(ApiResponse<VillaDTO>), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status404NotFound)]
         [ProducesResponseType(typeof(ApiResponse<object>), StatusCodes.Status500InternalServerError)]
+        [Authorize(Roles = "Admin")]
         public async Task<ActionResult<ApiResponse<VillaDTO>>> DeleteVilla(int id)
         {
 
