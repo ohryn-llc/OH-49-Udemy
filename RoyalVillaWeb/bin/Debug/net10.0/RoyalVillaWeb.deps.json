@@ -8,12 +8,55 @@
     ".NETCoreApp,Version=v10.0": {
       "RoyalVillaWeb/1.0.0": {
         "dependencies": {
+          "Asp.Versioning.Mvc": "10.0.1",
+          "Asp.Versioning.Mvc.ApiExplorer": "10.0.1",
           "AutoMapper": "16.2.0",
           "RoyalVilla.DTO": "1.0.0",
           "System.IdentityModel.Tokens.Jwt": "8.22.0"
         },
         "runtime": {
           "RoyalVillaWeb.dll": {}
+        }
+      },
+      "Asp.Versioning.Abstractions/10.1.0": {
+        "runtime": {
+          "lib/net10.0/Asp.Versioning.Abstractions.dll": {
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.1.9707.2725"
+          }
+        }
+      },
+      "Asp.Versioning.Http/10.0.1": {
+        "dependencies": {
+          "Asp.Versioning.Abstractions": "10.1.0"
+        },
+        "runtime": {
+          "lib/net10.0/Asp.Versioning.Http.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.9707.2734"
+          }
+        }
+      },
+      "Asp.Versioning.Mvc/10.0.1": {
+        "dependencies": {
+          "Asp.Versioning.Http": "10.0.1"
+        },
+        "runtime": {
+          "lib/net10.0/Asp.Versioning.Mvc.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.9707.30383"
+          }
+        }
+      },
+      "Asp.Versioning.Mvc.ApiExplorer/10.0.1": {
+        "dependencies": {
+          "Asp.Versioning.Mvc": "10.0.1"
+        },
+        "runtime": {
+          "lib/net10.0/Asp.Versioning.Mvc.ApiExplorer.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.9707.30383"
+          }
         }
       },
       "AutoMapper/16.2.0": {
@@ -91,6 +134,8 @@
       },
       "RoyalVilla.DTO/1.0.0": {
         "dependencies": {
+          "Asp.Versioning.Mvc": "10.0.1",
+          "Asp.Versioning.Mvc.ApiExplorer": "10.0.1",
           "AutoMapper": "16.2.0",
           "System.IdentityModel.Tokens.Jwt": "8.22.0"
         },
@@ -108,6 +153,34 @@
       "type": "project",
       "serviceable": false,
       "sha512": ""
+    },
+    "Asp.Versioning.Abstractions/10.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RwdgC5O0baZ4pt30pAKKPQHq2CV4unBKA4HWoTeu7NY9ZwXM0dWYGf1Ipc5GK0eFBe9cMeqz4pGpPncMz4/ZNQ==",
+      "path": "asp.versioning.abstractions/10.1.0",
+      "hashPath": "asp.versioning.abstractions.10.1.0.nupkg.sha512"
+    },
+    "Asp.Versioning.Http/10.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-g0ayV/9ho3tGgooC6eF5p1063I1WzlxFJDYQrigcGnW+mLvui6eXrcW5hzTHhQREroUR3ZwXQrIN2SAIoi+KDw==",
+      "path": "asp.versioning.http/10.0.1",
+      "hashPath": "asp.versioning.http.10.0.1.nupkg.sha512"
+    },
+    "Asp.Versioning.Mvc/10.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OqoFPKKxXkNmw62H3CgXkPrf1L4PPwwyYr9QMP6itt/khKTIayqaHhK6F2e3jt6KHc4s23cWAUbu+Z5GPEeMaw==",
+      "path": "asp.versioning.mvc/10.0.1",
+      "hashPath": "asp.versioning.mvc.10.0.1.nupkg.sha512"
+    },
+    "Asp.Versioning.Mvc.ApiExplorer/10.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ylPZe+LheFp0pt2tSMq2pPeGAkMLqWVOn5+1/xOB/eUj889n9b35Sny08bSQ0ziAGIFjp3BBTXaYsWJjRoFV4A==",
+      "path": "asp.versioning.mvc.apiexplorer/10.0.1",
+      "hashPath": "asp.versioning.mvc.apiexplorer.10.0.1.nupkg.sha512"
     },
     "AutoMapper/16.2.0": {
       "type": "package",

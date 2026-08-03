@@ -1,9 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "T8HzeW0bQ5s=",
+  "dgSpecHash": "Vksz2KyAKjU=",
   "success": true,
   "projectFilePath": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla.DTO\\RoyalVilla.DTO.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\ActivBowser9177\\.nuget\\packages\\asp.versioning.abstractions\\10.1.0\\asp.versioning.abstractions.10.1.0.nupkg.sha512",
+    "C:\\Users\\ActivBowser9177\\.nuget\\packages\\asp.versioning.http\\10.0.1\\asp.versioning.http.10.0.1.nupkg.sha512",
+    "C:\\Users\\ActivBowser9177\\.nuget\\packages\\asp.versioning.mvc\\10.0.1\\asp.versioning.mvc.10.0.1.nupkg.sha512",
+    "C:\\Users\\ActivBowser9177\\.nuget\\packages\\asp.versioning.mvc.apiexplorer\\10.0.1\\asp.versioning.mvc.apiexplorer.10.0.1.nupkg.sha512",
     "C:\\Users\\ActivBowser9177\\.nuget\\packages\\automapper\\16.2.0\\automapper.16.2.0.nupkg.sha512",
     "C:\\Users\\ActivBowser9177\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
     "C:\\Users\\ActivBowser9177\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",

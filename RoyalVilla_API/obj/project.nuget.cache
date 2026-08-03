@@ -1,9 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "yEYYXSxm9nA=",
+  "dgSpecHash": "rnBgMMGRk9Y=",
   "success": true,
   "projectFilePath": "C:\\code\\udemy\\OH-49\\RoyalVilla\\RoyalVilla_API\\RoyalVilla_API.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\ActivBowser9177\\.nuget\\packages\\asp.versioning.abstractions\\10.1.0\\asp.versioning.abstractions.10.1.0.nupkg.sha512",
+    "C:\\Users\\ActivBowser9177\\.nuget\\packages\\asp.versioning.http\\10.0.1\\asp.versioning.http.10.0.1.nupkg.sha512",
+    "C:\\Users\\ActivBowser9177\\.nuget\\packages\\asp.versioning.mvc\\10.0.1\\asp.versioning.mvc.10.0.1.nupkg.sha512",
+    "C:\\Users\\ActivBowser9177\\.nuget\\packages\\asp.versioning.mvc.apiexplorer\\10.0.1\\asp.versioning.mvc.apiexplorer.10.0.1.nupkg.sha512",
     "C:\\Users\\ActivBowser9177\\.nuget\\packages\\automapper\\16.2.0\\automapper.16.2.0.nupkg.sha512",
     "C:\\Users\\ActivBowser9177\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\ActivBowser9177\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",

@@ -1,8 +1,13 @@
 {
   "openapi": "3.1.1",
   "info": {
-    "title": "RoyalVilla_API | v1",
-    "version": "1.0.0"
+    "title": "Demo Royal API",
+    "description": "Demo API -- 1.0",
+    "contact": {
+      "name": "Royal Villa",
+      "email": "g@gmain.com"
+    },
+    "version": "v1"
   },
   "servers": [
     {
@@ -211,7 +216,7 @@
         }
       }
     },
-    "/api/villa-amenities": {
+    "/api/v1/villa-amenities": {
       "get": {
         "tags": [
           "VillaAmenities"
@@ -387,7 +392,7 @@
         }
       }
     },
-    "/api/villa-amenities/{id}": {
+    "/api/v1/villa-amenities/{id}": {
       "get": {
         "tags": [
           "VillaAmenities"
@@ -686,7 +691,7 @@
         }
       }
     },
-    "/api/villa": {
+    "/api/v1/villa": {
       "get": {
         "tags": [
           "Villa"
@@ -862,7 +867,7 @@
         }
       }
     },
-    "/api/villa/{id}": {
+    "/api/v1/villa/{id}": {
       "get": {
         "tags": [
           "Villa"

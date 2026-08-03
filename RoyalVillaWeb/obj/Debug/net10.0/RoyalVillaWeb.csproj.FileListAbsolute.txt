@@ -108,3 +108,8 @@ C:\code\udemy\OH-49\RoyalVilla\RoyalVillaWeb\bin\Debug\net10.0\Microsoft.Identit
 C:\code\udemy\OH-49\RoyalVilla\RoyalVillaWeb\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
 C:\code\udemy\OH-49\RoyalVilla\RoyalVillaWeb\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
 C:\code\udemy\OH-49\RoyalVilla\RoyalVillaWeb\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\code\udemy\OH-49\RoyalVilla\RoyalVillaWeb\bin\Debug\net10.0\Asp.Versioning.Abstractions.dll
+C:\code\udemy\OH-49\RoyalVilla\RoyalVillaWeb\bin\Debug\net10.0\Asp.Versioning.Http.dll
+C:\code\udemy\OH-49\RoyalVilla\RoyalVillaWeb\bin\Debug\net10.0\Asp.Versioning.Mvc.dll
+C:\code\udemy\OH-49\RoyalVilla\RoyalVillaWeb\bin\Debug\net10.0\Asp.Versioning.Mvc.ApiExplorer.dll
+C:\code\udemy\OH-49\RoyalVilla\RoyalVillaWeb\obj\Debug\net10.0\RoyalVillaWeb.MvcApplicationPartsAssemblyInfo.cs

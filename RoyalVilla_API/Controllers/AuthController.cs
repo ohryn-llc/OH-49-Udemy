@@ -1,14 +1,18 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using Asp.Versioning;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Win32;
+using RoyalVilla.DTO;
 using RoyalVilla_API.Models;
 using RoyalVilla_API.Services;
-using RoyalVilla.DTO;
 
 namespace RoyalVilla_API.Controllers
 {
     [Route("api/auth")]
+    [ApiVersionNeutral] //will have to display in all versions
     [ApiController]
+    //if no version specified, will default to default version specified in Program.cs.
+
     public class AuthController : ControllerBase
     {
 

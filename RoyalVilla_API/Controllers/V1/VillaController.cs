@@ -1,17 +1,22 @@
-﻿using Microsoft.AspNetCore.Http;
-using Microsoft.AspNetCore.Mvc;
-using RoyalVilla_API.Data;
-using System.Reflection.Metadata.Ecma335;
-using RoyalVilla_API.Models;
-using RoyalVilla.DTO;
-using Microsoft.EntityFrameworkCore;
+﻿using Asp.Versioning;
 using AutoMapper;
 using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using RoyalVilla.DTO;
+using RoyalVilla_API.Data;
+using RoyalVilla_API.Models;
+using System.Reflection.Metadata.Ecma335;
 
-namespace RoyalVilla_API.Controllers
+namespace RoyalVilla_API.Controllers.V1
 {
     //[Route("api/[controller]")]
-    [Route("api/villa")]
+    //[Route("api/v1/villa")]
+    [Route("api/v{version:apiVersion}/villa")]
+    //[ApiExplorerSettings(GroupName = "v1")]
+    [ApiVersion("1.0")]
+    //[ApiVersion("2.0")]
     [ApiController]
     //[Authorize]
     //[Authorize(Roles = "Admin")]
